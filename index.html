@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>What's for Dinner</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <nav>
+        <div class="container py-3">
+            <div class="inner d-flex justify-content-between align-items-center">
+                <div class="nav-left">
+                    <div class="logo d-flex gap-4 align-items-center">
+                        <div class="logo-pic d-flex justify-content-center align-items-center text-white rounded-circle">
+                            <i class="fa-solid fa-utensils fs-5"></i>
+                        </div>
+                        <div>
+                            <h2 class="header-text fw-bolder">What's For Dinner</h2>
+                            <p class="secondary-text">Your daily meal inspiration</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-right d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <i class="fa-solid fa-gear"></i>
+                    <div class="rounded-circle">
+                        <img src="assests/imageye___-_imgi_1_avatar-4.jpg" alt="Profile pic">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main">
+        <div class="container">
+
+            <div class="inner d-flex rounded overflow-hidden">
+                <div class="main-left position-relative">
+                    <img id="mealImage" class="w-100 h-100 object-fit-cover" src="assests/seafood.jpg" alt="Food">
+                    <span class="review rounded-pill p-2"><i class="fa-solid fa-star"></i> <span id="mealRating">4.8</span> (<span id="mealReviews">445</span> reviews)</span>
+                    <div class="desc d-flex justify-content-evenly p-2 rounded-4">
+                        <div class="prep flex-column">
+                            <i class="fa-solid fa-clock"></i>
+                            <p>Prep time</p>
+                            <p id="mealPrepTime">20 min</p>
+                        </div>
+                        <div class="cook-time flex-column">
+                            <i class="fa-solid fa-fire-burner"></i>
+                            <p>Cook time</p>
+                            <p id="mealCookTime">15 min</p>
+                        </div>
+                        <div class="servings flex-column">
+                            <i class="fa-solid fa-people-group"></i>
+                            <p>Servings</p>
+                            <p id="mealServings">2 people</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="main-right p-3 bg-white">
+                    <div class="top-header d-flex flex-column">
+                        <div class="category d-flex">
+                            <div class="diff rounded-pill">
+                                <p id="mealDifficulty" class="text-green">Intermediate</p>
+                            </div>
+                            <div class="nationality rounded-pill">
+                                <p id="mealKitchen" class="text-primary">Asian</p>
+                            </div>
+                        </div>
+                        <div class="main-header d-flex align-items-center justify-content-between">
+                            <h1 id="mealName">Pad Thai</h1>
+                            <div class="icons d-flex gap-2">
+                                <i class="fa-solid fa-bookmark"></i>
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                        </div>
+                        <h2 id="mealDescription" class="fs-4">Popular Thai stir-fried noodles with shrimp and peanuts</h2>
+                        <div id="extended-banner" class="extended-banner d-none rounded-3 p-3 mb-3">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <strong>Extended Preparation Time</strong>
+                            <p class="m-0">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                        </div>
+                    </div>
+                    <ul class="nav nav-tabs justify-content-center" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients" type="button" role="tab" aria-controls="ingredients" aria-selected="true">Ingredients</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions" type="button" role="tab" aria-controls="instructions" aria-selected="false">Instructions</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition" type="button" role="tab" aria-controls="nutrition" aria-selected="false">Nutrition</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="chief-tab" data-bs-toggle="tab" data-bs-target="#chief" type="button" role="tab" aria-controls="chief" aria-selected="false">Chef's tip</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="myTabContent">
+
+                        <div class="tab-pane fade show active px-2" id="ingredients" role="tabpanel" aria-labelledby="ingredients-tab">
+                            <div class="inner-tabs" id="mealIngredients">
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade px-2" id="instructions" role="tabpanel" aria-labelledby="instructions-tab">
+                            <div class="inner-tabs" id="mealInstructions">
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade px-2" id="nutrition" role="tabpanel" aria-labelledby="nutrition-tab">
+                            <div class="row g-3 nutrition-grid" id="mealNutrition">
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade px-2" id="chief" role="tabpanel" aria-labelledby="chief-tab">
+                            <div id="chefTips" class="lead">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button id="try-another-btn" class="btn btn-warning mt-2 bottom-0 position-absolute"><i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
